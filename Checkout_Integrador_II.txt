@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Estilo Urbano</title>
+
+  <!-- CDN do Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+  <!-- Cabeçalho -->
+  <header class="bg-gray-800 p-5 shadow-md">
+    <h1 class="text-3xl font-bold text-center tracking-widest uppercase">
+      Barbearia Estilo Urbano
+    </h1>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="max-w-3xl mx-auto mt-10 p-6 bg-gray-800 shadow-lg rounded-xl">
+
+    <!-- Descrição -->
+    <section class="text-center">
+      <h2 class="text-2xl font-semibold mb-3">Cortes Modernos e Tradicionais</h2>
+      <p class="text-gray-300 mb-6">
+        Na Estilo Urbano, oferecemos cortes de cabelo, barba e cuidados masculinos 
+        com atendimento profissional e ambiente confortável.  
+        Qualidade, estilo e personalidade em cada detalhe.
+      </p>
+    </section>
+
+    <!-- Imagem -->
+    <div class="flex justify-center mb-6">
+      <img 
+        src="https://images.unsplash.com/photo-1599351431406-716f3a6fa1a3"
+        alt="Barbearia"
+        class="rounded-xl shadow-lg w-full max-w-md border border-gray-700"
+      >
+    </div>
+
+    <!-- Botão de ação -->
+    <div class="text-center">
+      <a 
+        href="#"
+        class="bg-yellow-600 text-gray-900 px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-yellow-500 transition uppercase tracking-wide"
+      >
+        Agendar Horário
+      </a>
+    </div>
+
+  </main>
+
+</body>
+</html>
